@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Football Hub: matches, transfers, farewells</title>
+<meta name="claude:search" content="Football Fresh News by Saidmairxon, a football hub with match results and fixtures for England, Spain, Germany, Italy and France, the Uzbekistan Super League final table, major 2026 transfers and a memorial list of football people who died in 2026. Tabs, league buttons and a search box on a stadium scoreboard design.">
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@600;800&family=Roboto:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef4ef;--card:#fff;--ink:#0d241b;--mut:#516a5f;--line:#c4d6cb;--turf:#0b6b43;--on:#fff;--led:#a85b00;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#06150f;--card:#0d241b;--ink:#eef7f0;--mut:#9bb5a8;--line:#24473a;--turf:#0f7a4d;--led:#ffc23d;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#06150f;--card:#0d241b;--ink:#eef7f0;--mut:#9bb5a8;--line:#24473a;--turf:#0f7a4d;--led:#ffc23d;color-scheme:dark}
+:root{box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}*{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 Roboto,sans-serif}
+header{color:#fff;padding:36px 16px;text-align:center}
+h1{font:800 clamp(48px,12vw,112px)/.9 'Roboto Condensed',sans-serif;margin:0}
+main{max-width:820px;margin:auto;padding:16px}
+nav{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+button,input{font:600 18px 'Roboto Condensed',sans-serif;border:2px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px;border-radius:4px}
+button{cursor:pointer}button[aria-pressed=true]{background:var(--turf);border-color:var(--turf);color:var(--on)}
+input{width:100%;margin-bottom:8px}
+h2{font:800 30px 'Roboto Condensed',sans-serif;margin:24px 0 8px;border-bottom:3px solid var(--turf)}
+.m{display:grid;grid-template-columns:1fr 84px 1fr;gap:8px;align-items:center;padding:9px 4px;border-bottom:1px solid var(--line)}
+.m span:first-child{text-align:right}.m b{font:800 24px 'Roboto Condensed';text-align:center;color:var(--led)}.m small{grid-column:1/4;text-align:center;color:var(--mut)}
+.r{padding:10px 4px;border-bottom:1px solid var(--line)}.r small{display:block;color:var(--mut)}
+.w{overflow-x:auto}table{width:100%;border-collapse:collapse}td,th{padding:6px;border-bottom:1px solid var(--line);text-align:center}td:nth-child(2){text-align:left}
+p{color:var(--mut)}
+:root{--a:#0b6b43}
+:root body{--turf:var(--a);--bg:color-mix(in srgb,var(--a) 17%,#fff);--line:color-mix(in srgb,var(--a) 30%,#fff)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) body{--bg:color-mix(in srgb,var(--a) 28%,#05080a);--card:color-mix(in srgb,var(--a) 14%,#0b1014);--line:color-mix(in srgb,var(--a) 50%,#0b1014)}}
+:root[data-theme=dark] body{--bg:color-mix(in srgb,var(--a) 28%,#05080a);--card:color-mix(in srgb,var(--a) 14%,#0b1014);--line:color-mix(in srgb,var(--a) 50%,#0b1014)}
+header{background:var(--a)}#ln{justify-content:center;margin:14px 0 0}
+:root{--b:#d4a017;--c:#0aa36c}
+:root body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='49'%3E%3Cpath d='M14 0v8L0 16v17l14 8v8M14 8l14 8v17l-14 8' fill='none' stroke='%23888' stroke-opacity='.22'/%3E%3C/svg%3E"),radial-gradient(circle at 0 25%,color-mix(in srgb,var(--b) 50%,transparent),transparent 45%),radial-gradient(circle at 100% 65%,color-mix(in srgb,var(--c) 50%,transparent),transparent 45%),repeating-linear-gradient(135deg,transparent 0 40px,color-mix(in srgb,var(--a) 9%,transparent) 40px 80px);background-attachment:fixed;min-height:100vh}
+header{position:relative;overflow:hidden;padding:48px 16px 28px;border-bottom:6px solid var(--b);background:radial-gradient(ellipse at 0 0,#fff9,transparent 38%),radial-gradient(ellipse at 100% 0,#fff9,transparent 38%),repeating-linear-gradient(90deg,#0000 0 60px,#0002 60px 120px),linear-gradient(120deg,var(--a),color-mix(in srgb,var(--c) 60%,#000),var(--a))}
+header svg{position:absolute;inset:0;width:100%;height:100%;opacity:.35;pointer-events:none}header>*:not(svg){position:relative}
+h1{font-style:italic;text-shadow:3px 3px 0 var(--b),7px 7px 0 var(--c),0 12px 28px #000a}
+.ball{display:inline-block;font-size:52px;animation:hop 1s ease-in-out 4 alternate}
+@keyframes hop{to{transform:translateY(-22px) rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.ball{animation:none}}
+button[aria-pressed=true]{background:linear-gradient(135deg,var(--a),color-mix(in srgb,var(--c) 65%,#000));border-color:var(--b);box-shadow:0 0 14px var(--b)}
+h2{border:0;color:#fff;padding:6px 18px;background:linear-gradient(100deg,var(--a),color-mix(in srgb,var(--c) 65%,#000));clip-path:polygon(0 0,100% 0,calc(100% - 22px) 100%,0 100%)}
+.m,.r{margin:8px 0;padding:12px 10px;background:linear-gradient(90deg,color-mix(in srgb,var(--a) 22%,var(--card)),var(--card) 40% 60%,color-mix(in srgb,var(--c) 22%,var(--card)));border:1px solid var(--line);border-left:6px solid var(--a);border-right:6px solid var(--c);border-radius:10px;box-shadow:0 4px 12px #0003}
+.m b{background:#07110d;color:#ffd04d;border-radius:6px;padding:2px 0;box-shadow:inset 0 0 0 2px var(--b)}
+.m i{display:inline-grid;place-items:center;width:30px;height:34px;margin:0 6px;vertical-align:middle;font:800 13px 'Roboto Condensed';color:#fff;text-shadow:0 1px 2px #000;clip-path:polygon(0 0,100% 0,100% 65%,50% 100%,0 65%)}
+table{background:var(--card)}th{background:var(--a);color:#fff}tr:nth-child(2) td{background:color-mix(in srgb,#ffc400 35%,var(--card));font-weight:600}
+</style></head><body>
+<header><svg viewBox="0 0 800 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="#fff" stroke-width="3"><path d="M20 15h760v210H20zM400 15v210M20 60h110v120H20M780 60H670v120h110"/><circle cx="400" cy="120" r="70"/></svg><div class="ball" aria-hidden="true">⚽</div><h1>Football Fresh News</h1><div style="font-size:14px;margin:6px 0">by Saidmairxon</div><div id="sub"></div><nav id="ln"></nav></header>
+<main><nav id="tabs"></nav><nav id="lg"></nav><input id="q" placeholder="Search a team or player" aria-label="Search a team or player"><div id="out" aria-live="polite"></div></main>
+<script>
+const L={
+"England APL":{d:"Played 30–31 Dec",p:"Hull City,0-5,Leeds;Tottenham,1-1,Brighton;Everton,0-0,Man City;Coventry,1-3,Brentford;Crystal Palace,0-2,Bournemouth;Fulham,1-2,Arsenal;Man United,2-0,Sunderland;Newcastle,2-2,Nottingham Forest;Aston Villa,2-5,Liverpool;Ipswich,0-4,Chelsea",n:"Leeds,2 Jan 01:00,Everton;Brighton,2 Jan 17:30,Man United;Arsenal,2 Jan 20:00,Ipswich;Brentford,2 Jan 20:00,Crystal Palace;Liverpool,2 Jan 20:00,Coventry;Nottingham Forest,2 Jan 20:00,Fulham;Sunderland,2 Jan 20:00,Hull City;Bournemouth,2 Jan 22:30,Aston Villa;Chelsea,3 Jan 19:00,Newcastle;Man City,3 Jan 21:30,Tottenham"},
+"Spain LaLiga":{d:"Played 19–22 Dec",p:"Sevilla,4-0,Racing;Valencia,0-2,Espanyol;Osasuna,1-3,Villarreal;Barcelona,3-0,Real Sociedad;Rayo,3-2,Malaga;Celta,0-2,Atletico;Alaves,2-0,Elche;Getafe,1-0,Levante;Deportivo,0-3,Real Madrid;Athletic,2-1,Betis",n:"Rayo,2 Jan 18:00,Atletico;Levante,2 Jan 20:15,Valencia;Real Sociedad,2 Jan 22:30,Osasuna;Espanyol,3 Jan 01:00,Barcelona;Villarreal,3 Jan 18:00,Sevilla;Real Madrid,3 Jan 20:15,Getafe;Malaga,3 Jan 22:30,Elche;Racing,3 Jan 22:30,Athletic;Celta,4 Jan 01:00,Deportivo;Betis,5 Jan 01:00,Alaves"},
+"Germany Bundesliga":{d:"Played 19–20 Dec",p:"Bayern,2-0,Werder;Leverkusen,4-1,Frankfurt;Augsburg,3-2,Paderborn;Mainz,2-2,Cologne;Elversberg,1-1,Hamburg;Leipzig,2-0,Dortmund;Freiburg,2-1,Stuttgart;Union Berlin,1-5,Hoffenheim;Schalke,2-1,Gladbach",n:"Dortmund,9 Jan 00:30,Mainz;Stuttgart,9 Jan 19:30,Augsburg;Hoffenheim,9 Jan 19:30,Elversberg;Frankfurt,9 Jan 19:30,Schalke;Cologne,9 Jan 19:30,Freiburg;Paderborn,9 Jan 19:30,Leipzig;Gladbach,9 Jan 22:30,Bayern;Werder,10 Jan 19:30,Union Berlin;Hamburg,10 Jan 21:30,Leverkusen"},
+"Italy Serie A":{d:"Played 18–21 Dec",p:"Frosinone,2-6,Lazio;Lecce,1-5,Inter;Sassuolo,4-1,Parma;Milan,1-1,Como;Roma,0-3,Juventus;Fiorentina,1-3,Bologna;Torino,1-0,Cagliari;Venezia,1-2,Monza;Genoa,0-2,Udinese;Atalanta,2-2,Napoli",n:"Cagliari,2 Jan 16:30,Genoa;Fiorentina,2 Jan 19:00,Lazio;Torino,2 Jan 19:00,Venezia;Roma,2 Jan 22:00,Frosinone;Monza,3 Jan 00:45,Milan;Inter,3 Jan 16:30,Sassuolo;Como,3 Jan 19:00,Lecce;Udinese,3 Jan 19:00,Atalanta;Parma,3 Jan 22:00,Napoli;Bologna,4 Jan 00:45,Juventus"},
+"France Ligue 1":{d:"Played 11–14 Dec",p:"Auxerre,1-1,Toulouse;PSG,2-0,Paris FC;Angers,1-0,Strasbourg;Brest,0-1,Troyes;Le Havre,2-0,Le Mans;Nice,1-2,Lens;Lorient,2-0,Lille;Rennes,4-2,Monaco;Lyon,1-2,Marseille",n:"Brest,2 Jan 21:00,Marseille;Lorient,3 Jan 01:00,Auxerre;Monaco,3 Jan 01:00,Nice;Toulouse,3 Jan 01:00,Angers;Troyes,3 Jan 01:00,Rennes;Le Mans,3 Jan 19:00,Lyon;Lille,3 Jan 21:15,Strasbourg;Paris FC,3 Jan 21:15,Le Havre;Lens,4 Jan 00:45,PSG"},
+"Uzbekistan Super League":{d:"Relegation play-offs, December",p:"Surkhon,0-2,Bunyodkor;Surkhon,1-0,Olympic-Mobiuz",n:""}};
+const uz="Neftchi,20,5,5,65;Pakhtakor,19,8,3,65;Navbahor,18,7,5,61;Nasaf,15,9,6,54;Lokomotiv,15,7,8,52;AGMK,14,6,10,48;Buxoro,12,8,10,44;Qizilqum,12,5,13,41;Dinamo Samarqand,10,9,11,39;Sogdiana,10,6,14,36;Andijan,10,5,15,35;Surkhon,7,12,11,33;Xorazm,7,9,14,30;Bunyodkor,9,2,19,29;Kokand 1912,5,9,16,24;Mash’al,2,3,25,9";
+const T="Enzo Fernández,Chelsea,Man City,€145m;Morgan Rogers,Aston Villa,Chelsea,€138m;Elliot Anderson,Nottingham Forest,Man City,€135m;Yan Diomande,RB Leipzig,Real Madrid,€125m;Bradley Barcola,PSG,Liverpool,€125m;Sandro Tonali,Newcastle,Tottenham,€108m;Mateus Fernandes,West Ham,Tottenham,€99m;Ayyoub Bouaddi,Lille,Man City,€95m;Savinho,Man City,Tottenham,€87.7m;Bruno Guimarães,Newcastle,Arsenal,€87.5m;Anthony Gordon,Newcastle,Barcelona,€80m;Carlos Baleba,Brighton,Man United,€75.9m;Gonçalo Ramos,PSG,Milan,about €74m;Ferran Torres,Barcelona,PSG,€50m;Moise Kean,Fiorentina,Como,€35m plus bonuses;Rodri,Man City,Barcelona,summer 2026;Marc Cucurella,Chelsea,Real Madrid,summer 2026";
+const D="Bernard Bosquier,21 Dec,84,French defender: Sochaux and Saint-Étienne and Marseille;Theodor Redder,December,85,German footballer: Borussia Dortmund;Peter Butler,12 Dec,60,English player and manager;Jim Black,11 Dec,83,Scottish player and manager;Georges Lech,10 Dec,81,French international: Lens and Reims;Robert Nouzaret,6 Dec,83,French coach: built up Montpellier;Tenibon Sindou Yéo,6 Dec,26,Chad midfielder: collapsed during a match;Shekinah Wankina N’Simba,3 Dec,,Congolese player: collapsed during a match;Kevin Keegan,July,75,Liverpool and England great: two Ballons d’Or;Michael Eneramo,24 Apr,40,Former Nigeria striker;Mircea Lucescu,7 Apr,80,Romanian coach;Tony Field,7 Jan,79,English forward: Blackburn and New York Cosmos";
+const X={"Matches":["O‘yinlar","Матчи"],"Transfers":["Transferlar","Трансферы"],"In memory":["Xotira","Память"],
+"England APL":["Angliya APL","Англия АПЛ"],"Spain LaLiga":["Ispaniya La Liga","Испания Ла Лига"],"Germany Bundesliga":["Germaniya Bundesliga","Германия Бундеслига"],"Italy Serie A":["Italiya A Seriya","Италия Серия А"],"France Ligue 1":["Fransiya Liga 1","Франция Лига 1"],"Uzbekistan Super League":["O‘zbekiston Superligasi","Суперлига Узбекистана"],
+"Played 30–31 Dec":["30–31-dekabr o‘yinlari","Сыграно 30–31 декабря"],"Played 19–22 Dec":["19–22-dekabr o‘yinlari","Сыграно 19–22 декабря"],"Played 19–20 Dec":["19–20-dekabr o‘yinlari","Сыграно 19–20 декабря"],"Played 18–21 Dec":["18–21-dekabr o‘yinlari","Сыграно 18–21 декабря"],"Played 11–14 Dec":["11–14-dekabr o‘yinlari","Сыграно 11–14 декабря"],"Relegation play-offs, December":["Pley-off (ligada qolish), dekabr","Стыковые матчи, декабрь"],
+"Coming next":["Navbatdagi o‘yinlar","Ближайшие матчи"],"Nothing matches your search here.":["Qidiruv bo‘yicha hech narsa topilmadi.","По запросу ничего не найдено."],
+"2026 final table":["2026-yil yakuniy jadvali","Итоговая таблица 2026"],"The season is over. Neftchi are champions.":["Mavsum tugadi. Neftchi chempion.","Сезон окончен. «Нефтчи» — чемпион."],
+"Club":["Klub","Клуб"],"W":["G‘","В"],"D":["D","Н"],"L":["M","П"],"Pts":["Ochko","Очки"],
+"Big moves, summer 2026":["Yirik transferlar, 2026-yil yozi","Крупные переходы, лето 2026"],"The January 2027 window has only just opened, so its deals are not listed.":["2027-yil yanvar transfer oynasi endigina ochildi, shuning uchun uning kelishuvlari kiritilmagan.","Январское окно 2027 только открылось, поэтому его сделок здесь нет."],
+"Remembered, 2026":["2026-yilda vafot etganlar","Ушедшие в 2026 году"],"A selection, not a complete record.":["Bu to‘liq ro‘yxat emas.","Это не полный список."],
+"Search a team or player":["Jamoa yoki futbolchini qidiring","Поиск команды или игрока"],
+"Snapshot of 1 January 2027. Match times are Tashkent time.":["2027-yil 1-yanvar holatiga. O‘yin vaqti Toshkent vaqti bilan.","Данные на 1 января 2027. Время матчей ташкентское."],
+"about €74m":["taxminan €74m","около €74 млн"],"€35m plus bonuses":["€35m va bonuslar","€35 млн плюс бонусы"],"summer 2026":["2026-yil yozi","лето 2026"],"to":["→","→"],"aged":["yoshi","возраст"],
+"French defender: Sochaux and Saint-Étienne and Marseille":["Fransiyalik himoyachi: Sosho, Sent-Etyen, Marsel","Французский защитник: «Сошо», «Сент-Этьен», «Марсель»"],
+"German footballer: Borussia Dortmund":["Germaniyalik futbolchi: Borussiya Dortmund","Немецкий футболист: «Боруссия» Дортмунд"],
+"English player and manager":["Angliyalik futbolchi va murabbiy","Английский игрок и тренер"],"Scottish player and manager":["Shotlandiyalik futbolchi va murabbiy","Шотландский игрок и тренер"],
+"French international: Lens and Reims":["Fransiya terma jamoasi a’zosi: Lans, Reyms","Игрок сборной Франции: «Ланс», «Реймс»"],"French coach: built up Montpellier":["Fransiyalik murabbiy: Monpelyeni yuksaltirgan","Французский тренер, поднявший «Монпелье»"],
+"Chad midfielder: collapsed during a match":["Chadlik yarim himoyachi: o‘yin paytida yiqilgan","Полузащитник из Чада: потерял сознание во время матча"],"Congolese player: collapsed during a match":["Kongolik futbolchi: o‘yin paytida yiqilgan","Конголезский игрок: потерял сознание во время матча"],
+"Liverpool and England great: two Ballons d’Or":["Liverpul va Angliya afsonasi: ikki «Oltin to‘p»","Легенда «Ливерпуля» и Англии: два «Золотых мяча»"],"Former Nigeria striker":["Nigeriyaning sobiq hujumchisi","Бывший нападающий сборной Нигерии"],"Romanian coach":["Ruminiyalik murabbiy","Румынский тренер"],"English forward: Blackburn and New York Cosmos":["Angliyalik hujumchi: Blekbern, Nyu-York Kosmos","Английский нападающий: «Блэкберн», «Нью-Йорк Космос»"]};
+const P={"England APL":["#e0a100","#d6006d"],"Spain LaLiga":["#ffc400","#e8590c"],"Germany Bundesliga":["#e30613","#222222"],"Italy Serie A":["#00a651","#e10600"],"France Ligue 1":["#d4ff00","#1f3fbf"],"Uzbekistan Super League":["#f0f4ff","#0099b5"]};
+const C={"England APL":"#4a1173","Spain LaLiga":"#b3261e","Germany Bundesliga":"#8a5a00","Italy Serie A":"#0a4fa8","France Ligue 1":"#006d77","Uzbekistan Super League":"#0b7a3b"};
+const M={Dec:["dekabr","дек."],Jan:["yanvar","янв."],December:["dekabr","декабрь"],July:["iyul","июль"],Apr:["aprel","апр."]};
+let ui=0;const t=s=>ui&&X[s]?X[s][ui-1]:s;
+const dt=s=>ui?s.replace(/December|July|Dec|Jan|Apr/,m=>M[m][ui-1]):s;
+const $=id=>document.getElementById(id);let tab="Matches",lg="England APL";
+const rows=s=>s?s.split(";").map(x=>x.split(",")):[];
+const hit=a=>a.concat(a.map(t)).join(" ").toLowerCase().includes($("q").value.toLowerCase());
+const badge=n=>{let h=0;for(const c of n)h=(h*31+c.charCodeAt(0))%360;return `<i aria-hidden="true" style="background:linear-gradient(90deg,hsl(${h} 70% 42%) 50%,hsl(${(h+70)%360} 70% 30%) 50%)">${n.slice(0,2).toUpperCase()}</i>`};
+const match=a=>`<div class="m"><span>${a[0]}${badge(a[0])}</span><b>${a[1].includes(":")?"v":a[1].replace("-"," – ")}</b><span>${badge(a[2])}${a[2]}</span>${a[1].includes(":")?`<small>${dt(a[1])}</small>`:""}</div>`;
+const list=(h,a,f)=>{a=a.filter(hit);return `<h2>${t(h)}</h2>`+(a.length?a.map(f).join(""):`<p>${t("Nothing matches your search here.")}</p>`)};
+function nav(id,items,cur,set){$(id).innerHTML="";items.forEach(i=>{const b=document.createElement("button");b.textContent=t(i);b.setAttribute("aria-pressed",i==cur);b.onclick=()=>{set(i);draw()};$(id).append(b)})}
+function draw(){
+document.documentElement.lang=["en","uz","ru"][ui];
+document.documentElement.style.setProperty("--a",tab=="Matches"?C[lg]:"#0b6b43");
+(tab=="Matches"?P[lg]:["#d4a017","#0aa36c"]).forEach((v,i)=>document.documentElement.style.setProperty(i?"--c":"--b",v));
+$("sub").textContent=t("Snapshot of 1 January 2027. Match times are Tashkent time.");
+$("q").placeholder=t("Search a team or player");$("q").setAttribute("aria-label",$("q").placeholder);
+nav("ln",["O‘zbekcha","Русский","English"],["English","O‘zbekcha","Русский"][ui],v=>ui={"English":0,"O‘zbekcha":1,"Русский":2}[v]);
+nav("tabs",["Matches","Transfers","In memory"],tab,v=>tab=v);
+nav("lg",tab=="Matches"?Object.keys(L):[],lg,v=>lg=v);
+let h="";
+if(tab=="Matches"){const l=L[lg];
+if(l.n)h+=list("Coming next",rows(l.n),match);
+h+=list(l.d,rows(l.p),match);
+if(lg[0]=="U")h+=`<h2>${t("2026 final table")}</h2><p>${t("The season is over. Neftchi are champions.")}</p><div class="w"><table><tr><th>#</th><th>${t("Club")}</th><th>${t("W")}</th><th>${t("D")}</th><th>${t("L")}</th><th>${t("Pts")}</th></tr>${rows(uz).map((r,i)=>[i+1,...r]).filter(hit).map(r=>"<tr>"+r.map(c=>`<td>${c}</td>`).join("")+"</tr>").join("")}</table></div>`}
+else if(tab=="Transfers")h=list("Big moves, summer 2026",rows(T),a=>`<div class="r"><b>${a[0]}</b>, ${t(a[3])}<small>${a[1]} ${t("to")} ${a[2]}</small></div>`)+`<p>${t("The January 2027 window has only just opened, so its deals are not listed.")}</p>`;
+else h=list("Remembered, 2026",rows(D),a=>`<div class="r"><b>${a[0]}</b>${a[2]?", "+t("aged")+" "+a[2]:""}<small>${dt(a[1])} 2026. ${t(a[3])}</small></div>`)+`<p>${t("A selection, not a complete record.")}</p>`;
+$("out").innerHTML=h}
+$("q").oninput=draw;draw();
+</script></body></html>
